@@ -61,6 +61,9 @@ Please refer to the detailed instructions provided in the [SFT](SFT/) directory 
 ## Guidelines for the Evaluation Pipeline
 Please refer to the detailed instructions provided in the [evaluation](evaluation/) directory for implementation guidelines.
 
+## Guidelines for Reinforcement Learning Auto-Generation
+Please refer to the [RL](RL/) directory for a lightweight pipeline that converts SWE-style issue, patch, and verifier outputs into repair RL rollout records.
+
 
 ## How to Use the Model
 

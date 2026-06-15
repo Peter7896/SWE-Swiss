@@ -1,0 +1,2 @@
+{"instance_id":"demo__repo-1","model_patch":"diff --git a/parser.py b/parser.py\n@@\n- return row.rstrip(',').split(',')\n+ return row.split(',')\n","normalized_patch":"diff --git a/parser.py b/parser.py\n@@\n- return row.rstrip(',').split(',')\n+ return row.split(',')\n"}
+{"instance_id":"demo__repo-1","model_patch":"diff --git a/parser.py b/parser.py\n@@\n- return row.rstrip(',').split(',')\n+ return row.split(',')\n","normalized_patch":"diff --git a/parser.py b/parser.py\n@@\n- return row.rstrip(',').split(',')\n+ return row.split(',')\n"}

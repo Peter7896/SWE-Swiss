@@ -1,0 +1,1 @@
+{"instance_id":"demo__repo-1","repo":"demo/repo","base_commit":"abc123","problem_statement":"The parser drops trailing fields when a CSV row ends with an empty cell."}
